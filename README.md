@@ -4,8 +4,6 @@
   <img alt="Ibrahim Ahmed: automation systems that keep running" src="header-light.gif" width="100%">
 </picture>
 
-# Ibrahim Ahmed
-
 I build automation systems that keep running after I hand them over: content pipelines that publish on a schedule, AI agents wired into real workflows, and small internal tools that replace manual work. Most of it is Python and JavaScript in GitHub Actions, calling LLMs and APIs. The test I care about is whether a system still runs a month later with nobody watching it.
 
 ### What I've shipped
